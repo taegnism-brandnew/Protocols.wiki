@@ -1,4 +1,4 @@
-***** Layer 2 *****
+@@@ Layer 2
 [0x0000] Start(LSB): 0x05
 [0x0001] Start(MSB): 0x64
 [0x0002] Len: 5~255 //Essential: Ctrl(1B), Dst(2B), Src(2B)/Optional: User Data(0~250B)
